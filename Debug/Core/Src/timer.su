@@ -1,0 +1,16 @@
+timer.c:19:6:setTimer0	16	static
+timer.c:23:6:setTimer1	16	static
+timer.c:27:6:setTimer2	16	static
+timer.c:31:6:setTimer3	16	static
+timer.c:35:6:setTimer4	16	static
+timer.c:40:6:timerRun	4	static
+timer.c:63:5:endTimer0	4	static
+timer.c:70:5:endTimer1	4	static
+timer.c:77:5:endTimer2	4	static
+timer.c:84:5:endTimer3	4	static
+timer.c:91:5:endTimer4	4	static
+timer.c:98:6:clearTimer0	4	static
+timer.c:103:6:clearTimer1	4	static
+timer.c:108:6:clearTimer2	4	static
+timer.c:113:6:clearTimer3	4	static
+timer.c:118:6:clearTimer4	4	static

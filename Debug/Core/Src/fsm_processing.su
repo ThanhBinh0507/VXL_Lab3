@@ -1,0 +1,3 @@
+fsm_processing.c:3:6:handleButtonPress	8	static
+fsm_processing.c:21:6:runFsm1	8	static
+fsm_processing.c:111:6:runFsm2	8	static
